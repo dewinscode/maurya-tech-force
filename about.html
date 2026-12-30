@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us &amp; Leadership | Maurya Tech Force Private Limited</title>
+  <meta name="description" content="Meet Indrajeet Kumar (CEO & Founder) and Yuvraj Singh (Founder) of Maurya Tech Force Private Limited (CIN: U78100BR2026PTC090613), an MCA-registered manpower solutions company based in Nalanda, Bihar." />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- TOP OFFICIAL MCA COMPLIANCE BAR -->
+  <div class="top-compliance-bar">
+    <div class="container top-compliance-inner">
+      <div class="compliance-lines">
+        <div class="compliance-item">
+          <span class="c-num">1</span>
+          <span><strong>MCA Registered Company</strong> | Professional Manpower Solutions</span>
+        </div>
+        <span class="compliance-divider" aria-hidden="true"></span>
+        <div class="compliance-item">
+          <span class="c-num">2</span>
+          <span>Registered Under the Companies Act, 2013 | CIN:</span>
+          <button type="button" class="cin-copy-inline" data-copy-cin="U78100BR2026PTC090613" title="Click to copy CIN">
+            U78100BR2026PTC090613
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="top-contact-quick">
+        <a href="tel:+919162692632">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91 91626 92632
+        </a>
+        <a href="mailto:info@mauryatechforce.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          info@mauryatechforce.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION HEADER -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Maurya Tech Force Private Limited Home">
+        <span class="brand-mark-wrap">
+          <img src="assets/images/logo-mark.png" alt="Maurya Tech Force Logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MAURYA <span>TECH FORCE</span></span>
+          <span class="brand-sub">Private Limited &middot; Manpower Solutions</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#roles">Open Roles</a></li>
+          <li><a href="#roadmap">Vision Roadmap</a></li>
+          <li><a href="#incorporation">Verify CIN</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-open-hire="General Staffing">Hire Talent</button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-apply="General Registration">Apply Free</button>
+        <button type="button" id="mobile-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <aside class="mobile-drawer-panel" aria-label="Mobile Navigation">
+      <div class="drawer-header">
+        <div class="brand-link">
+          <span class="brand-mark-wrap" style="width:44px;height:30px;">
+            <img src="assets/images/logo-mark.png" alt="Maurya Tech Force" />
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" style="font-size:14px;">MAURYA <span>TECH FORCE</span></span>
+            <span class="brand-sub">Pvt. Ltd.</span>
+          </span>
+        </div>
+        <button type="button" class="drawer-close" data-close-drawer aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <ul class="drawer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us &amp; Directors</a></li>
+        <li><a href="index.html#services">Workforce Services</a></li>
+        <li><a href="index.html#roles">Open Roles (0% Fee)</a></li>
+        <li><a href="#directors">Founders &amp; Directors</a></li>
+        <li><a href="#roadmap">Vision Roadmap</a></li>
+        <li><a href="#incorporation">Verify CIN Details</a></li>
+        <li><a href="index.html#contact">Contact Office</a></li>
+      </ul>
+      <div class="drawer-cta-group">
+        <button type="button" class="btn btn-primary" data-open-apply="General Registration">Apply Free (Job Seekers)</button>
+        <button type="button" class="btn btn-dark" data-open-hire="General Staffing">Hire Workforce (Employers)</button>
+        <div class="drawer-meta">
+          <strong>CIN:</strong> <span class="mono">U78100BR2026PTC090613</span><br />
+          <strong>HQ:</strong> Tungi, Nalanda, Bihar - 803216<br />
+          <strong>Call:</strong> +91 91626 92632
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- ABOUT PAGE HERO -->
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span style="color:var(--ink);font-weight:600;">About Us</span>
+          </nav>
+          <div class="hero-badges" style="margin-bottom:14px;">
+            <span class="pill pill-emerald">
+              <span class="dot"></span>
+              Incorporated 29 Dec 2026 &middot; Companies Act, 2013
+            </span>
+          </div>
+          <h1>Building an Ethical, <span>Tech-Driven</span> Workforce Ecosystem</h1>
+          <p>
+            Headquartered in Nalanda, Bihar, <strong>Maurya Tech Force Private Limited</strong> is a next-generation manpower solutions company founded by Computer Science engineers with one clear mission: connect deserving youth with genuine, zero-fee careers across India.
+          </p>
+          <div class="hero-cta-row" style="margin-bottom:0;">
+            <a href="#directors" class="btn btn-primary btn-lg">Meet Our Directors</a>
+            <a href="#incorporation" class="btn btn-outline btn-lg">MCA Credentials</a>
+          </div>
+        </div>
+
+        <div class="about-logo-showcase reveal">
+          <img src="assets/images/logo-full.png" alt="Maurya Tech Force Manpower Solutions Official Logo" />
+          <div class="about-logo-meta">
+            <span style="font-weight:600;color:var(--ink);">Maurya Tech Force Private Limited</span>
+            <span>CIN: <strong>U78100BR2026PTC090613</strong></span>
+            <span>Village + Post Tungi, District Nalanda, Bihar - 803216</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECTORS & FOUNDERS (PRIMARY SPOTLIGHT) -->
+    <section id="directors" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Meet Our Leadership</span>
+          <h2 class="section-title">Founders &amp; Directors</h2>
+          <p class="section-desc">
+            The technical visionaries and engineers driving youth empowerment, ethical recruitment, and reliable workforce partnerships.
+          </p>
+        </div>
+
+        <div class="leaders-grid reveal">
+          <!-- Indrajeet Kumar -->
+          <article class="leader-card">
+            <div class="leader-photo-wrap">
+              <img src="assets/images/indrajeet-kumar.jpg" alt="Indrajeet Kumar - CEO & Founder, Maurya Tech Force Private Limited" />
+            </div>
+            <div class="leader-body">
+              <span class="leader-role-pill">CEO &amp; Founder</span>
+              <h3>Indrajeet Kumar</h3>
+              <div class="leader-edu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                B.Tech in Computer Science and Engineering
+              </div>
+              <p class="leader-quote">
+                &ldquo;Empowering youth with honest, zero-fee opportunities isn&rsquo;t just our business model &mdash; it&rsquo;s our responsibility. Every skilled mind deserves a fair stage where talent speaks louder than connections. Together, we are building a transparent workforce bridge from Bihar to India&rsquo;s leading industries.&rdquo;
+              </p>
+              <div class="leader-links">
+                <a class="icon-btn" href="mailto:info@mauryatechforce.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a class="icon-btn" href="tel:+919162692632">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Office Desk
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Yuvraj Singh -->
+          <article class="leader-card">
+            <div class="leader-photo-wrap">
+              <img src="assets/images/yuvraj-singh.jpg" alt="Yuvraj Singh - Founder, Maurya Tech Force Private Limited" />
+            </div>
+            <div class="leader-body">
+              <span class="leader-role-pill">Founder</span>
+              <h3>Yuvraj Singh</h3>
+              <div class="leader-edu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                B.Tech in Computer Science and Engineering
+              </div>
+              <p class="leader-quote">
+                &ldquo;Great organizations are built by disciplined people given the right direction at the right time. Our mission is to turn ambition into reliable careers through structured training, ethical hiring, and strong corporate partnerships. Don&rsquo;t wait for the future of work &mdash; step forward and build it with us.&rdquo;
+              </p>
+              <div class="leader-links">
+                <a class="icon-btn" href="mailto:info@mauryatechforce.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  Email
+                </a>
+                <a class="icon-btn" href="tel:+919162692632">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Office Desk
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY STORY, MISSION & VISION -->
+    <section class="section section-mist">
+      <div class="container">
+        <div class="story-grid reveal">
+          <div class="story-text">
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="section-title" style="margin-bottom:18px;">Why We Started Maurya Tech Force</h2>
+            <p>
+              Every year, thousands of capable students and skilled workers from Nalanda and across Bihar complete their 10th, 12th, ITI, Diploma, and B.Tech education with big dreams &mdash; yet too many face unreliable brokers, confusing information, or unfair placement charges.
+            </p>
+            <p>
+              Seeing this challenge firsthand, <strong>Indrajeet Kumar</strong> and <strong>Yuvraj Singh</strong> &mdash; both B.Tech graduates in Computer Science and Engineering &mdash; founded <strong>Maurya Tech Force Private Limited</strong> on 29 December 2026 under the Companies Act, 2013.
+            </p>
+            <p>
+              Our brand emblem reflects our core belief: focused human effort backed by modern momentum can move massive goals forward. We pair technology-driven screening with grounded human support to serve both job seekers and industrial employers with integrity.
+            </p>
+          </div>
+
+          <div class="mv-grid">
+            <div class="mv-card">
+              <h3>Our Mission</h3>
+              <p>To eliminate recruitment middlemen and connect skilled and aspiring youth with verified, zero-fee careers while delivering dependable, well-screened manpower to businesses across India.</p>
+            </div>
+            <div class="mv-card dark-border">
+              <h3>Our Vision</h3>
+              <p>To become one of India&rsquo;s most trusted tech-enabled manpower and skill-readiness partners &mdash; bridging the rural-urban employment gap from Bihar&rsquo;s heartland to national industrial hubs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">What Guides Us</span>
+          <h2 class="section-title">Our Core Values</h2>
+          <p class="section-desc">Principles behind every candidate call, employer proposal, and deployment cycle.</p>
+        </div>
+
+        <div class="values-grid reveal">
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>Zero-Fee Integrity</h3>
+            <p>Candidates never pay us for interviews or placements. Honesty is non-negotiable.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Disciplined Execution</h3>
+            <p>Clear communication, timely mobilization, and reliable coordination from day one.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Tech-First Mindset</h3>
+            <p>Leveraging modern digital screening and data organization to replace messy manual tracking.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Youth Empowerment</h3>
+            <p>Creating dignified pathways for 10th, 12th, ITI, Diploma, and B.Tech talent from every district.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>Employer Reliability</h3>
+            <p>Pre-verified profiles matched closely to shift, safety, and technical expectations.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Corporate Transparency</h3>
+            <p>MCA-incorporated identity with publicly verifiable CIN and clear operating policies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTIVATIONAL BANNER -->
+    <section class="quote-banner">
+      <div class="container quote-banner-inner reveal">
+        <blockquote>&ldquo;Talent Is Everywhere &mdash; Our Job Is to Build the <span>Bridge to Opportunity.</span>&rdquo;</blockquote>
+        <p>&mdash; Indrajeet Kumar &amp; Yuvraj Singh, Maurya Tech Force Private Limited &mdash;</p>
+      </div>
+    </section>
+
+    <!-- FUTURE GOALS & VISION ROADMAP (Inspired by Reference) -->
+    <section id="roadmap" class="section section-mist">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Strategic Direction</span>
+          <h2 class="section-title">Our Future Goals &amp; Vision Roadmap</h2>
+          <p class="section-desc">Key milestones we are actively building toward for young India and enterprise hiring partners.</p>
+        </div>
+
+        <div class="roadmap-grid reveal">
+          <div class="roadmap-card">
+            <span class="roadmap-num">01 /</span>
+            <h3>Pan-India Placement Network</h3>
+            <p>Expanding direct employer ties across Pune, Chennai, Bengaluru, Noida, Gurugram, and Hyderabad industrial hubs.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">02 /</span>
+            <h3>Bridging Rural-Urban Gap</h3>
+            <p>Bringing structured career guidance and verified job access straight to district and block-level youth in Bihar.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">03 /</span>
+            <h3>Next-Gen IT &amp; AI Readiness</h3>
+            <p>Introducing practical workshops in software fundamentals, web tools, and workplace digital literacy.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">04 /</span>
+            <h3>Apprenticeship Alignment</h3>
+            <p>Preparing frameworks to collaborate with industry-backed apprenticeship and structured trainee programs.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">05 /</span>
+            <h3>Scaled Zero-Fee Hiring</h3>
+            <p>Building sustainable employer-funded staffing models that keep every candidate placement strictly free.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">06 /</span>
+            <h3>District Career Desks</h3>
+            <p>Establishing accessible local coordination hubs for candidate counseling, screening, and documentation.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">07 /</span>
+            <h3>Campus-to-Corporate Drives</h3>
+            <p>Partnering with ITIs, polytechnics, and engineering colleges for organized placement readiness drives.</p>
+          </div>
+          <div class="roadmap-card">
+            <span class="roadmap-num">08 /</span>
+            <h3>Digital Candidate Portal</h3>
+            <p>Developing streamlined online profile tracking and faster employer-candidate matching infrastructure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFICIAL MCA INCORPORATION CARD -->
+    <section id="incorporation" class="section">
+      <div class="container">
+        <div class="verify-card reveal">
+          <div class="verify-left">
+            <div>
+              <div class="verify-seal-row">
+                <img src="assets/images/logo-circle.png" alt="Maurya Tech Force Seal" />
+                <div>
+                  <h3>Official Incorporation Record</h3>
+                  <p>Ministry of Corporate Affairs &middot; Govt. of India</p>
+                </div>
+              </div>
+              <p class="verify-desc" style="margin-top:20px;">
+                Incorporated on <strong>29 December 2026</strong> under sub-section (2) of section 7 and sub-section (1) of section 8 of the Companies Act, 2013 and rule 18 of the Companies (Incorporation) Rules, 2014.
+              </p>
+            </div>
+
+            <div class="verify-cin-box">
+              <div>
+                <span>Corporate Identity Number (CIN)</span>
+                <strong>U78100BR2026PTC090613</strong>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-copy-cin="U78100BR2026PTC090613">Copy CIN</button>
+            </div>
+          </div>
+
+          <div class="verify-right">
+            <div class="verify-facts">
+              <div class="verify-fact">
+                <span>Company Name</span>
+                <strong>Maurya Tech Force Private Limited</strong>
+              </div>
+              <div class="verify-fact">
+                <span>Incorporation Date</span>
+                <strong>29 December 2026</strong>
+              </div>
+              <div class="verify-fact">
+                <span>Type</span>
+                <strong>Company Limited by Shares</strong>
+              </div>
+              <div class="verify-fact">
+                <span>Central Registration Centre</span>
+                <strong>Manesar (RoC Records)</strong>
+              </div>
+              <div class="verify-fact full">
+                <span>Registered Office Address</span>
+                <strong>C/O Kunti Devi, Village + Post Tungi, Tola Tungi Panch, Biharsharif, District Nalanda - 803216, Bihar</strong>
+              </div>
+            </div>
+            <div class="verify-actions">
+              <a href="https://www.mca.gov.in" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Verify on mca.gov.in</a>
+              <a href="index.html#contact" class="btn btn-outline btn-sm">Contact Office</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <img src="assets/images/logo-circle.png" alt="Maurya Tech Force Seal" />
+            <div>
+              <strong>Maurya Tech Force Pvt. Ltd.</strong>
+              <span>Professional Manpower Solutions</span>
+            </div>
+          </div>
+          <p>
+            An MCA-registered manpower solutions company incorporated under the Companies Act, 2013 &mdash; dedicated to ethical, zero-fee employment for youth and reliable staffing for growing industries across India.
+          </p>
+          <div class="footer-cin-pill">
+            <span>CIN:</span>
+            <strong>U78100BR2026PTC090613</strong>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us &amp; Founders</a></li>
+            <li><a href="index.html#services">Workforce Services</a></li>
+            <li><a href="index.html#roles">Open Roles</a></li>
+            <li><a href="#incorporation">Verify CIN</a></li>
+            <li><a href="index.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Industrial Manpower</a></li>
+            <li><a href="index.html#services">Technical &amp; QC Staffing</a></li>
+            <li><a href="index.html#services">IT &amp; Software Talent</a></li>
+            <li><a href="index.html#services">Logistics &amp; Facility Staff</a></li>
+            <li><a href="index.html#process">Candidate Onboarding</a></li>
+            <li><a href="index.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Registered Office</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Village + Post Tungi, District Nalanda, Bihar - 803216</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+919162692632">+91 91626 92632</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@mauryatechforce.com">info@mauryatechforce.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <span><strong>Zero-Fee Fraud Prevention Notice:</strong> Maurya Tech Force Private Limited does not authorize any agent or individual to collect money from job seekers. All candidate applications are strictly free. Report suspicious requests immediately to +91 91626 92632.</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> <strong>Maurya Tech Force Private Limited</strong>. All rights reserved.</span>
+        <span>CIN: <strong class="mono">U78100BR2026PTC090613</strong> &middot; Nalanda, Bihar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919162692632?text=Hello%20Maurya%20Tech%20Force%20Pvt.%20Ltd.%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    <span>WhatsApp Help</span>
+  </a>
+
+  <!-- MODAL: CANDIDATE APPLY FREE -->
+  <div id="apply-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="apply-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="apply-modal-title">Apply Free &mdash; Candidate Form</h3>
+          <p id="apply-modal-subtitle">100% Zero Candidate Fee Policy</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="apply-form-wrap">
+          <form id="apply-form" class="form-stack">
+            <div class="field">
+              <label for="apply-role">Selected Role / Category</label>
+              <input id="apply-role" type="text" readonly style="background:var(--bg-mist);font-weight:600;" />
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="apply-name">Full Name *</label>
+                <input id="apply-name" type="text" required placeholder="Enter full name" />
+              </div>
+              <div class="field">
+                <label for="apply-phone">Phone / WhatsApp *</label>
+                <input id="apply-phone" type="tel" required placeholder="10-digit mobile" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="apply-qual">Qualification *</label>
+                <select id="apply-qual" required>
+                  <option value="10th Pass">10th Pass</option>
+                  <option value="12th Pass">12th Pass</option>
+                  <option value="ITI">ITI (Technical)</option>
+                  <option value="Diploma / Polytechnic">Diploma / Polytechnic</option>
+                  <option value="B.Tech / BE">B.Tech / BE</option>
+                  <option value="Graduate / Other">Graduate / Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="apply-city">Preferred City</label>
+                <input id="apply-city" type="text" placeholder="e.g. Pune / Noida / Any" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Submit Free Application</button>
+          </form>
+        </div>
+        <div id="apply-success-wrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: EMPLOYER HIRE TALENT -->
+  <div id="hire-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="hire-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="hire-modal-title">Request Manpower Proposal</h3>
+          <p>Partner with Maurya Tech Force Private Limited</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="hire-form-wrap">
+          <form id="hire-form" class="form-stack">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="hire-company">Company Name *</label>
+                <input id="hire-company" type="text" required placeholder="Your company name" />
+              </div>
+              <div class="field">
+                <label for="hire-contact">Contact Person *</label>
+                <input id="hire-contact" type="text" required placeholder="Your full name" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="hire-phone">Phone Number *</label>
+                <input id="hire-phone" type="tel" required placeholder="10-digit mobile" />
+              </div>
+              <div class="field">
+                <label for="hire-count">Required Headcount</label>
+                <input id="hire-count" type="text" placeholder="e.g. 30 operators" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="hire-service">Staffing Service</label>
+                <select id="hire-service">
+                  <option value="Industrial & Production Manpower">Industrial &amp; Production Manpower</option>
+                  <option value="Technical & Engineering Staffing">Technical &amp; Engineering Staffing</option>
+                  <option value="IT & Software Recruitment">IT &amp; Software Recruitment</option>
+                  <option value="Facility & Logistics Workforce">Facility &amp; Logistics Workforce</option>
+                  <option value="General Staffing">General Staffing</option>
+                  <option value="Bulk Manpower Supply">Bulk Manpower Supply</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="hire-location">Job Location</label>
+                <input id="hire-location" type="text" placeholder="e.g. Bengaluru / Pune" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-dark btn-lg" style="width:100%;">Prepare Staffing Request</button>
+          </form>
+        </div>
+        <div id="hire-success-wrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
